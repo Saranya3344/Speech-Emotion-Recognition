@@ -1,0 +1,9 @@
+
+venv/
+newenv/
+.idea/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Audio_Speech_Actors_01-24/
+dataset/
